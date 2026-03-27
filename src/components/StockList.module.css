@@ -1,0 +1,74 @@
+/* src/components/StockList.module.css */
+.stockListSection {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+}
+
+.stockListSection h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.tableContainer {
+  overflow-x: auto;
+}
+
+.stockTable {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.stockTable th {
+  padding: 1rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.stockTable td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color 0.2s;
+  cursor: pointer;
+}
+
+.stockTable tbody tr:hover td {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.symbol {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.company {
+  color: var(--text-secondary);
+}
+
+.price {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.positive {
+  color: var(--success);
+  font-weight: 500;
+}
+
+.negative {
+  color: var(--danger);
+  font-weight: 500;
+}
+
+.tradeBtn {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.tradeBtn:hover {
+  background: var(--primary-gradient);
+  border-color: transparent;
+}

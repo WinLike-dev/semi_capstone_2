@@ -24,16 +24,16 @@ export default function UserSurvey({ onComplete }: UserSurveyProps) {
     <div className={styles.overlay}>
       <div className={`glass-panel animate-fade-in ${styles.modal}`}>
         <div className={styles.header}>
-          <h2>Welcome to AI Stock Predictor</h2>
-          <p>Let's personalize your AI investment strategy.</p>
+          <h2>AI 주식 예측기에 오신 것을 환영합니다</h2>
+          <p>맞춤형 AI 투자 전략을 설정해 보세요.</p>
         </div>
 
         <form onSubmit={handleSubmit} className={styles.formContainer}>
           {step === 1 && (
             <div className={styles.step}>
-              <h3>What is your investment experience?</h3>
+              <h3>투자 경험이 어떻게 되시나요?</h3>
               <div className={styles.options}>
-                {['Beginner', 'Intermediate', 'Advanced'].map((option) => (
+                {['초보자', '중급자', '고급자'].map((option) => (
                   <label key={option} className={styles.optionLabel}>
                     <input
                       type="radio"
@@ -52,16 +52,16 @@ export default function UserSurvey({ onComplete }: UserSurveyProps) {
                 onClick={handleNext}
                 disabled={!formData.experience}
               >
-                Next Step
+                다음 단계
               </button>
             </div>
           )}
 
           {step === 2 && (
             <div className={styles.step}>
-              <h3>What are your primary goals?</h3>
+              <h3>주요 투자 목표는 무엇인가요?</h3>
               <div className={styles.options}>
-                {['Short-term trading', 'Long-term growth', 'Dividend income'].map((option) => (
+                {['단기 트레이딩', '장기 성장', '배당 수익'].map((option) => (
                   <label key={option} className={styles.optionLabel}>
                     <input
                       type="radio"
@@ -75,14 +75,14 @@ export default function UserSurvey({ onComplete }: UserSurveyProps) {
                 ))}
               </div>
               <div className={styles.actions}>
-                <button type="button" className="button" onClick={() => setStep(1)}>Back</button>
+                <button type="button" className="button" onClick={() => setStep(1)}>뒤로</button>
                 <button 
                   type="button" 
                   className="button button-primary" 
                   onClick={handleNext}
                   disabled={!formData.goal}
                 >
-                  Next Step
+                  다음 단계
                 </button>
               </div>
             </div>
@@ -90,9 +90,9 @@ export default function UserSurvey({ onComplete }: UserSurveyProps) {
 
           {step === 3 && (
             <div className={styles.step}>
-              <h3>How much risk are you willing to take?</h3>
+              <h3>어느 정도의 위험을 감수할 수 있나요?</h3>
               <div className={styles.options}>
-                {['Low Risk', 'Moderate Risk', 'High Risk'].map((option) => (
+                {['저위험 (안정형)', '중위험 (중립형)', '고위험 (공격형)'].map((option) => (
                   <label key={option} className={styles.optionLabel}>
                     <input
                       type="radio"
@@ -106,13 +106,13 @@ export default function UserSurvey({ onComplete }: UserSurveyProps) {
                 ))}
               </div>
               <div className={styles.actions}>
-                <button type="button" className="button" onClick={() => setStep(2)}>Back</button>
+                <button type="button" className="button" onClick={() => setStep(2)}>뒤로</button>
                 <button 
                   type="submit" 
                   className="button button-primary"
                   disabled={!formData.risk}
                 >
-                  Complete Setup
+                  설정 완료
                 </button>
               </div>
             </div>

@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AI Stock Dashboard",
-  description: "AI-powered dynamic stock trading UI",
+  title: "AI 주식 대시보드",
+  description: "AI 기반 동적 주식 거래 UI",
 };
 
 export default function RootLayout({
